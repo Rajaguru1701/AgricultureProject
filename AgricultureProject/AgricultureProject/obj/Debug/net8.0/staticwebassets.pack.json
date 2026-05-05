@@ -1,0 +1,49 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\AgricultureProject\\AgricultureProject\\AgricultureProject\\wwwroot\\LandsPhotos\\287b437b-61d1-4929-9aa4-1d276ae14edc.jpg",
+      "PackagePath": "staticwebassets\\LandsPhotos\\287b437b-61d1-4929-9aa4-1d276ae14edc.jpg"
+    },
+    {
+      "Id": "C:\\AgricultureProject\\AgricultureProject\\AgricultureProject\\wwwroot\\LandsPhotos\\9441bf16-0d66-45ca-a0e2-4044d879f0e8.png",
+      "PackagePath": "staticwebassets\\LandsPhotos\\9441bf16-0d66-45ca-a0e2-4044d879f0e8.png"
+    },
+    {
+      "Id": "C:\\AgricultureProject\\AgricultureProject\\AgricultureProject\\wwwroot\\LandsPhotos\\e5655523-fb18-44cf-93a0-4c2749829c73.jpg",
+      "PackagePath": "staticwebassets\\LandsPhotos\\e5655523-fb18-44cf-93a0-4c2749829c73.jpg"
+    },
+    {
+      "Id": "C:\\AgricultureProject\\AgricultureProject\\AgricultureProject\\wwwroot\\ProductPhotos\\3893bc8a-4f90-431c-8053-0a3c4f9dec65.jpg",
+      "PackagePath": "staticwebassets\\ProductPhotos\\3893bc8a-4f90-431c-8053-0a3c4f9dec65.jpg"
+    },
+    {
+      "Id": "C:\\AgricultureProject\\AgricultureProject\\AgricultureProject\\wwwroot\\ProductPhotos\\59a199d9-4646-4a53-88dc-1336455cc7e2.jpg",
+      "PackagePath": "staticwebassets\\ProductPhotos\\59a199d9-4646-4a53-88dc-1336455cc7e2.jpg"
+    },
+    {
+      "Id": "C:\\AgricultureProject\\AgricultureProject\\AgricultureProject\\wwwroot\\ProductPhotos\\7be039a0-d974-44a6-b878-c20500e477c1.jpg",
+      "PackagePath": "staticwebassets\\ProductPhotos\\7be039a0-d974-44a6-b878-c20500e477c1.jpg"
+    },
+    {
+      "Id": "C:\\AgricultureProject\\AgricultureProject\\AgricultureProject\\wwwroot\\ProductPhotos\\a9441b7d-ed4c-49ab-ab27-1e96fd8f7de4.jpg",
+      "PackagePath": "staticwebassets\\ProductPhotos\\a9441b7d-ed4c-49ab-ab27-1e96fd8f7de4.jpg"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.AgricultureProject.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.AgricultureProject.props",
+      "PackagePath": "build\\AgricultureProject.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.AgricultureProject.props",
+      "PackagePath": "buildMultiTargeting\\AgricultureProject.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.AgricultureProject.props",
+      "PackagePath": "buildTransitive\\AgricultureProject.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

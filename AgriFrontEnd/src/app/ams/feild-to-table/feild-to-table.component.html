@@ -1,0 +1,48 @@
+<div class="Feildtotable">
+    <div class="FeildtoTableBackground">
+        <div class="searchdiv">
+            <select id="select" name="" id="">
+                <option value="" disabled selected>Filter</option>
+                <option value="">HarvestedDate</option>
+            </select>
+            <img class="filterimg" src="assets/Images/filterimg.png" alt="">
+        </div>
+        <div class="searchdiv">
+            <input type="text" placeholder="Search" [(ngModel)]="filterText" (input)="filterData()">
+            <img src="assets/Images/searchlogo.png" alt="">
+        </div>
+    </div>
+
+    <div class="feildtotablesection2">
+
+
+        <div class="eachProduct" *ngFor="let data of filteredFeildToTableDetails">
+            <img class="productimg" [src]="data.productimage" alt="">
+            <div class="productTitle">
+                <h4>{{data.productname}}</h4>
+                <h4>{{data.amountperKG}} Rs/Kg</h4>
+            </div>
+            <h5>Total Stock : {{data.totalquantity}}kg</h5>
+            <h5>Harvested Date : {{data.harvesteddate}}</h5>
+            <h5>Update Date : {{data.updateddate}}</h5>
+            <p>From : {{data.seller.organizationname}}, {{data.seller.organizationaddress}}, {{data.seller.organizationphonenumber}}</p>
+            <div class="commentdiv">
+                <a href="">View Comments</a>
+                <div class="commentdivinner">
+                    <div class="quantitydiv">
+                        <h4>Quantity</h4>
+                        <select name="" id="" #ItemKg >
+                            <option value="2">2 Kg</option>
+                            <option value="4">4 Kg</option>
+                            <option value="6">6 Kg</option>
+                            <option value="10">10 Kg</option>
+                            <option value="15">15 Kg</option>
+                            <option value="20">20 Kg</option>
+                        </select>
+                    </div>
+                    <button type="button" class="button cartbutton" *ngIf="authObj.GetRole(authObj.GetToken())!='Seller'" (click)="CartAdd(data.id,data.amountperKG,ItemKg.value,data.sellerid)">Add to Cart</button>
+                </div>
+            </div>
+        </div> 
+    </div>
+</div>
